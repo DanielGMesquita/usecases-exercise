@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping(value = "/genres")
+@RequestMapping("/genres")
 public class GenreController {
 
   private final GenreService service;
