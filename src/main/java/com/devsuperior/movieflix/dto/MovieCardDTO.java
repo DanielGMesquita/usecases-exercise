@@ -1,50 +1,62 @@
 package com.devsuperior.movieflix.dto;
 
+import com.devsuperior.movieflix.entities.Movie;
+
 public class MovieCardDTO {
 
-    private Long id;
-    private String title;
-    private String subTitle;
-    private Integer year;
-    private String imgUrl;
+  private Long id;
+  private String title;
+  private String subTitle;
+  private Integer year;
+  private String imgUrl;
 
-    public Long getId() {
-        return id;
-    }
+  public MovieCardDTO() {}
 
-    public void setId(Long id) {
-        this.id = id;
-    }
+  public MovieCardDTO(Movie entity) {
+    this.id = entity.getId();
+    this.title = entity.getTitle();
+    this.subTitle = entity.getSubTitle();
+    this.year = entity.getYear();
+    this.imgUrl = entity.getImgUrl();
+  }
 
-    public String getTitle() {
-        return title;
-    }
+  public Long getId() {
+    return id;
+  }
 
-    public void setTitle(String title) {
-        this.title = title;
-    }
+  public void setId(Long id) {
+    this.id = id;
+  }
 
-    public String getSubTitle() {
-        return subTitle;
-    }
+  public String getTitle() {
+    return title;
+  }
 
-    public void setSubTitle(String subTitle) {
-        this.subTitle = subTitle;
-    }
+  public void setTitle(String title) {
+    this.title = title;
+  }
 
-    public Integer getYear() {
-        return year;
-    }
+  public String getSubTitle() {
+    return subTitle;
+  }
 
-    public void setYear(Integer year) {
-        this.year = year;
-    }
+  public void setSubTitle(String subTitle) {
+    this.subTitle = subTitle;
+  }
 
-    public String getImgUrl() {
-        return imgUrl;
-    }
+  public Integer getYear() {
+    return year;
+  }
 
-    public void setImgUrl(String imgUrl) {
-        this.imgUrl = imgUrl;
-    }
+  public void setYear(Integer year) {
+    this.year = year;
+  }
+
+  public String getImgUrl() {
+    return imgUrl;
+  }
+
+  public void setImgUrl(String imgUrl) {
+    this.imgUrl = imgUrl;
+  }
 }
